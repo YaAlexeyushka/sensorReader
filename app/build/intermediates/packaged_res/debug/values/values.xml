@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="accelerometer">Показания акселерометра</string>
+    <string name="app_name">Чтение датчиков</string>
+    <string name="light">Показания освещённости</string>
+    <string name="rotor">Показания углов вращения</string>
+    <string name="sensorAbsentA">На устройстве отсутствует датчик вращения относительно геомагнитного поля</string>
+    <string name="sensorAbsentL">На устройстве отсутствует датчик освещенности</string>
+    <string name="sensorAbsentR">На устройстве отсутствует датчик вектора вращения</string>
+    <style name="Theme.SensorReader" parent="Theme.MaterialComponents.DayNight.DarkActionBar">
+        <item name="colorPrimary">#6200EE</item>
+        <item name="colorPrimaryVariant">#3700B3</item>
+        <item name="colorOnPrimary">@android:color/white</item>
+        <item name="colorSecondary">#03DAC5</item>
+        <item name="colorSecondaryVariant">#018786</item>
+        <item name="colorOnSecondary">@android:color/black</item>
+    </style>
+</resources>

@@ -1,0 +1,19 @@
+R_DEF: Internal format may change without notice
+local
+drawable ic_launcher_background
+drawable ic_launcher_foreground
+id a
+id l
+id r
+id radioGroup
+layout activity_main
+mipmap ic_launcher
+mipmap ic_launcher_round
+string accelerometer
+string app_name
+string light
+string rotor
+string sensorAbsentA
+string sensorAbsentL
+string sensorAbsentR
+style Theme.SensorReader
